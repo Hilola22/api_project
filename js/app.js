@@ -46,3 +46,10 @@ function seeMore() {
     offset++;
     fetchData(`/users?limit=8&skip=${offset*8}`, createUsers)
 }
+
+const hamburger = document.querySelector(".navbar__icon");
+const popupMenu = document.querySelector(".popup-menu");
+
+hamburger.addEventListener("click", () => {
+  popupMenu.classList.toggle("active");
+});

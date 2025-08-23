@@ -1,3 +1,4 @@
-@import "global";
-@import "header";
-@import "posts";
+@use "global";
+@use "header";
+@use "posts-content";
+@use "footer";

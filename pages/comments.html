@@ -1,12 +1,78 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Comments</title>
-</head>
-<body>
-    
+    <link rel="stylesheet" href="../css/main.min.css" />
+    <link rel="stylesheet" href="../css/comments.min.css" />
+  </head>
+  <body>
+    <header class="header" id="header">
+      <div class="container">
+        <nav class="navbar">
+          <div class="navbar__logo">
+            <img src="../assets/api1.jpg" alt="" />
+          </div>
+          <ul class="navbar__collection">
+            <li class="navbar__item">
+              <a href="../index.html">Home</a>
+            </li>
+            <li class="navbar__item">
+              <a href="./posts.html">Posts</a>
+            </li>
+            <li class="navbar__item">
+              <a href="../index.html">About</a>
+            </li>
+            <li class="navbar__item">
+              <a href="../index.html">Contact</a>
+            </li>
+          </ul>
+          <div class="navbar-options">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <i class="fa-solid fa-user"></i>
+            <i class="fa-solid fa-cart-shopping"></i>
+            <i class="fa-solid fa-bars navbar__icon"></i>
+          </div>
+        </nav>
+        <div class="popup-menu">
+          <ul>
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./pages/posts.html">Posts</a></li>
+            <li><a href="./pages/comments.html">Comments</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="comments">
+        <div class="container">
+            <div class="loader"></div>
+          <div class="comments-wrapper"></div>
+          <div class="comments-skeleton">
+            <div class="skeleton-card">
+              <div class="skeleton-header"></div>
+              <div class="skeleton-body"></div>
+              <div class="skeleton-footer"></div>
+            </div>
+            <div class="skeleton-card">
+              <div class="skeleton-header"></div>
+              <div class="skeleton-body"></div>
+              <div class="skeleton-footer"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="container">
+        <div class="footer-text">
+          <p>My project @ 2025 | Full-Stack</p>
+        </div>
+      </div>
+    </footer>
     <script src="../js/comments.js"></script>
-</body>
+  </body>
 </html>

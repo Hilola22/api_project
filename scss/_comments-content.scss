@@ -1,0 +1,97 @@
+.comments {
+  background: dodgerblue;
+  padding: 60px 0;
+  height: 100%;
+}
+.comments-wrapper {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+.comments-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  padding: 16px;
+  margin: 20px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  max-width: 500px;
+}
+
+.comments-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+
+.comments-card__header {
+  font-size: 16px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.comments-card__header strong {
+  color: #ff6600;
+}
+
+.comments-card__body {
+  font-size: 15px;
+  color: #555;
+  margin-bottom: 12px;
+  line-height: 1.5;
+}
+
+.comments-card__footer {
+  font-size: 14px;
+  color: #777;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+@media (max-width: 768px) {
+  .comments {
+    &-wrapper {
+        grid-template-columns: repeat(2, 1fr);
+      .comments-card {
+        max-width: 100%;
+        padding: 12px;
+      }
+
+      .comments-card__header {
+        font-size: 14px;
+      }
+
+      .comments-card__body {
+        font-size: 14px;
+      }
+
+      .comments-card__footer {
+        font-size: 13px;
+      }
+    }
+  }
+}
+@media (max-width: 400px) {
+  .comments {
+    &-wrapper {
+    grid-template-columns: repeat(1, 1fr);
+      .comments-card {
+        max-width: 100%;
+        padding: 16px;
+      }
+
+      .comments-card__header {
+        font-size: 14px;
+      }
+
+      .comments-card__body {
+        font-size: 14px;
+      }
+
+      .comments-card__footer {
+        font-size: 13px;
+      }
+    }
+  }
+}

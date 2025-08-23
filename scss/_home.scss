@@ -1,174 +1,16 @@
-html {
-  scroll-behavior: smooth;
-}
-
 .header {
-  position: absolute;
-  width: 100%;
-  color: #0b0b0b;
-  background: white;
-}
-.navbar {
-  display: flex;
-  justify-content: space-between;
-  gap: 80px;
-  align-items: center;
-  padding: 0 20px;
-  height: 60px;
-  color: #ffffff;
-
-  &__logo {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    img {
-      width: 80px;
-      height: 60px;
-    }
-    p {
-      font-family: "Poppins", sans-serif;
-      font-size: 16px;
-      font-weight: 500;
-      cursor: pointer;
-
-      &:hover {
-        color: #ffffff99;
-        scroll-behavior: smooth;
-      }
-    }
+  .navbar-options {
+    display: inline-block;
+    color: dodgerblue;
+    font-size: 16px;
   }
-
-  &__collection {
-    display: flex;
-    gap: 40px;
-
-    a {
-      font-size: 16px;
-      color: #8b8e99;
-      text-decoration: none;
-      letter-spacing: 0.6px;
-      font-family: "Poppins", sans-serif;
-      font-weight: 500;
-      transition: 0.3s;
-
-      &:hover {
-        color: rgb(0, 0, 0);
-      }
-
-      &:active {
-        color: grey;
-      }
-    }
-
-    @media (max-width: 1024px) {
-      .navbar {
-        display: none;
-        &__icon {
-          display: block;
-        }
-        &__logo {
-          img {
-            width: 100px;
-            height: 100px;
-          }
-        }
-      }
-    }
-  }
-
-  &__options {
-    width: 22px;
-    height: 22px;
-    display: flex;
-    align-items: center;
-    margin-left: 30%;
-    justify-content: space-between;
-    gap: 10px;
-    i {
-      &:hover {
-        color: grey;
-        cursor: pointer;
-      }
-      .navbar__icon {
-        display: none;
-      }
-    }
-  }
-  @media (max-width: 768px) {
-    .navbar__collection {
-      display: none;
-      .navbar__icon {
-        display: block;
-      }
-    }
+  .navbar__icon {
+    display: none;
   }
 }
-
-.mobile-nav {
-  display: none;
-
-  @media (max-width: 768px) {
-    display: block;
-    position: fixed;
-    bottom: 0;
-    left: 0;
-    width: 100%;
-    background: #111;
-    box-shadow: 0 -2px 6px rgba(0, 0, 0, 0.3);
-    z-index: 1000;
-
-    ul {
-      display: flex;
-      justify-content: space-around;
-      align-items: center;
-      margin: 0;
-      padding: 10px 0;
-      list-style: none;
-
-      li {
-        button {
-          background: none;
-          border: none;
-          color: #fff;
-          font-size: 22px;
-          cursor: pointer;
-
-          &:hover {
-            color: orange;
-          }
-        }
-      }
-    }
-  }
-}
-
-.popup-menu {
-  display: none;
-  position: absolute;
-  top: 60px;
-  right: 20px;
-  background: #262626;
-  color: #fff;
-  border: 1px solid #ccc;
-  padding: 25px;
-  border-radius: 10px;
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
-  line-height: 30px;
-  cursor: pointer;
-  a:hover {
-    color: grey;
-  }
-}
-
-.popup-menu.active {
-  display: block;
-}
-
-// Hero start
 .hero {
   background: #0099ff;
   width: 100%;
-  height: 700px;
   &-wrapper {
     display: flex;
     justify-content: space-between;
@@ -202,6 +44,16 @@ html {
   }
 }
 @media (max-width: 990px) {
+  .header {
+    .navbar-options {
+      display: inline-block;
+      color: dodgerblue;
+      font-size: 16px;
+    }
+    .navbar__icon {
+      display: none;
+    }
+  }
   .hero-wrapper {
     gap: 50px;
     padding-top: 120px;
@@ -220,44 +72,66 @@ html {
 }
 
 @media (max-width: 768px) {
-  .hero-wrapper {
-    flex-direction: column-reverse;
-    text-align: center;
-    gap: 40px;
-    padding: 100px 20px 40px;
-
-    &__text {
-      h1 {
-        font-size: 36px;
-      }
-      p {
-        font-size: 14px;
-        margin: 20px 0;
-      }
+  .header {
+    .navbar-options {
+      display: inline-block;
+      color: dodgerblue;
     }
+    .navbar__icon {
+      display: inline-block;
+    }
+  }
+  .hero {
+    .hero-wrapper {
+      flex-direction: column-reverse;
+      text-align: center;
+      gap: 40px;
+      padding: 100px 20px 40px;
 
-    &__image img {
-      width: 100%;
+      &__text {
+        h1 {
+          font-size: 36px;
+        }
+        p {
+          font-size: 18px;
+          margin: 20px 0;
+        }
+      }
+
+      &__image img {
+        width: 100%;
+      }
     }
   }
 }
 
 @media (max-width: 480px) {
-  .hero-wrapper {
-    flex-direction: column-reverse;
-    padding: 80px 15px 30px;
-
-    &__text {
-      h1 {
-        font-size: 28px;
-      }
-      p {
-        font-size: 13px;
-      }
+  .header {
+    .navbar-options {
+      display: inline-block;
+      color: dodgerblue;
+      font-size: 12px;
     }
+    .navbar__icon {
+      display: inline-block;
+    }
+    .hero-wrapper {
+      flex-direction: column-reverse;
+      padding: 80px 15px 30px;
 
-    &__image img {
-      width: 100%;
+      &__text {
+        h1 {
+          font-size: 18px;
+        }
+        p {
+          font-size: 10px;
+        }
+      }
+
+      &__image img {
+        width: 100%;
+        height: 100px;
+      }
     }
   }
 }
@@ -380,8 +254,8 @@ html {
     .users {
       &-wrapper {
         grid-template-columns: repeat(1, 1fr);
-        img{
-            width: 100%;
+        img {
+          width: 100%;
         }
       }
     }
@@ -401,7 +275,6 @@ html {
   }
 
   &__image {
-    flex: 1;
     img {
       width: 100%;
       max-width: 500px;
@@ -459,7 +332,7 @@ html {
     .about {
       .about__wrapper {
         display: flex;
-        flex-direction: column-reverse; 
+        flex-direction: column-reverse;
         text-align: center;
         gap: 25px;
         align-items: center;
@@ -479,7 +352,7 @@ html {
     .about {
       .about__wrapper {
         display: flex;
-        flex-direction: column; 
+        flex-direction: column;
         text-align: center;
         gap: 10px;
         align-items: center;
@@ -603,23 +476,27 @@ html {
     }
   }
 }
+.popup-menu {
+  display: none;
+  position: absolute;
+  top: 60px;
+  right: 20px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+  z-index: 999;
+}
 
-//footer start
-footer {
-  background: #0077cc;
-  color: #fff;
-  bottom: 0;
-  left: 0;
-  width: 100%;
-  height: 65px;
-  text-align: center;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  &-text {
-    text-align: center;
-    p {
-      color: #fff;
-    }
-  }
+.popup-menu.active {
+  display: block;
+}
+
+.popup-menu ul {
+  list-style: none;
+  margin: 0;
+  padding: 10px;
+}
+
+.popup-menu ul li {
+  margin: 10px 0;
 }
