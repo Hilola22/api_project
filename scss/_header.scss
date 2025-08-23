@@ -8,6 +8,11 @@ html {
   color: #0b0b0b;
   background: white;
 }
+.navbar-options {
+  display: inline-block;
+  color: dodgerblue;
+}
+
 .navbar {
   display: flex;
   justify-content: space-between;
@@ -62,9 +67,9 @@ html {
 
     @media (max-width: 1024px) {
       .navbar {
-        display: none;
+        display: inline-block;
         &__icon {
-          display: block;
+          display: none;
         }
         &__logo {
           img {
@@ -95,12 +100,36 @@ html {
     }
   }
   @media (max-width: 768px) {
-    .navbar__collection {
-      display: none;
+    .header {
+    .navbar {
+      .navbar__collection{
+        display: none;
+      }
+      .navbar-options {
+        display: inline-block;
+        color: dodgerblue;
+      }
       .navbar__icon {
-        display: block;
+        display: none;
       }
     }
+  }
+  }
+  @media (max-width: 400px) {
+    .header {
+    .navbar {
+      .navbar__collection{
+        display: none;
+      }
+      .navbar-options {
+        display: inline-block;
+        color: dodgerblue;
+      }
+      .navbar__icon {
+        display: inline-block;
+      }
+    }
+  }
   }
 }
 

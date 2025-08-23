@@ -1,11 +1,14 @@
 .header {
-  .navbar-options {
-    display: inline-block;
-    color: dodgerblue;
-    font-size: 16px;
-  }
-  .navbar__icon {
-    display: none;
+  .navbar {
+    .navbar-options {
+      display: inline-block;
+      color: dodgerblue;
+      font-size: 16px;
+      .navbar__icon {
+      display: none;
+    }
+    }
+    
   }
 }
 .hero {
@@ -45,13 +48,15 @@
 }
 @media (max-width: 990px) {
   .header {
-    .navbar-options {
-      display: inline-block;
-      color: dodgerblue;
-      font-size: 16px;
-    }
-    .navbar__icon {
-      display: none;
+    .navbar {
+      .navbar-options {
+        display: inline-block;
+        color: dodgerblue;
+        font-size: 16px;
+      }
+      .navbar__icon {
+        display: none;
+      }
     }
   }
   .hero-wrapper {
@@ -73,12 +78,15 @@
 
 @media (max-width: 768px) {
   .header {
-    .navbar-options {
-      display: inline-block;
-      color: dodgerblue;
-    }
-    .navbar__icon {
-      display: inline-block;
+    .navbar {
+      .navbar-options {
+        display: inline-block;
+        color: dodgerblue;
+        .navbar__icon {
+        display: inline-block;
+      }
+      }
+      
     }
   }
   .hero {
@@ -107,31 +115,35 @@
 
 @media (max-width: 480px) {
   .header {
+    .navbar__collection{
+      display: none;
+    }
     .navbar-options {
       display: inline-block;
       color: dodgerblue;
       font-size: 12px;
-    }
-    .navbar__icon {
+      .navbar__icon {
       display: inline-block;
     }
-    .hero-wrapper {
-      flex-direction: column-reverse;
-      padding: 80px 15px 30px;
+    }
+    
+  }
+  .hero-wrapper {
+    flex-direction: column-reverse;
+    padding: 80px 15px 30px;
 
-      &__text {
-        h1 {
-          font-size: 18px;
-        }
-        p {
-          font-size: 10px;
-        }
+    &__text {
+      h1 {
+        font-size: 18px;
       }
+      p {
+        font-size: 10px;
+      }
+    }
 
-      &__image img {
-        width: 100%;
-        height: 100px;
-      }
+    &__image img {
+      width: 100%;
+      height: 100px;
     }
   }
 }

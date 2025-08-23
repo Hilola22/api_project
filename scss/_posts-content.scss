@@ -1,14 +1,24 @@
 .header {
-  .navbar {
-    .navbar-options {
-      display: inline-block;
-      color: dodgerblue;
-    }
+  .navbar-options {
+      display: flex;
+      align-items: center;
+      gap: 10px;
 
-    .navbar__icon {
-      display: block;
+      i {
+        font-size: 22px;
+        cursor: pointer;
+        color: dodgerblue;
+        transition: 0.3s;
+
+        &:hover {
+          color: grey;
+        }
+      }
+
+      .navbar__icon {
+        display: none; 
+      }
     }
-  }
 }
 .posts {
   padding: 60px 10px;
@@ -100,10 +110,11 @@
       .navbar-options {
         display: inline-block;
         color: dodgerblue;
-      }
-      .navbar__icon {
+        .navbar__icon {
         display: none;
       }
+      }
+      
     }
   }
   .posts {
@@ -119,10 +130,11 @@
       .navbar-options {
         display: inline-block;
         color: dodgerblue;
-      }
-      .navbar__icon {
+        .navbar__icon {
         display: inline-block;
       }
+      }
+      
     }
   }
   .posts {
@@ -131,17 +143,20 @@
     }
   }
 }
-@media (max-width: 600px) {
+@media (max-width: 400px) {
   .header {
-    .navbar {
-      .navbar-options {
-        display: inline-block;
-        color: dodgerblue;
-      }
-      .navbar__icon {
-        display: inline-block;
-      }
+    .navbar__collection{
+      display: none;
     }
+    .navbar-options {
+      display: inline-block;
+      color: dodgerblue;
+      font-size: 12px;
+      .navbar__icon {
+      display: inline-block;
+    }
+    }
+    
   }
   .posts {
     &-wrapper {
